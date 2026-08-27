@@ -7,7 +7,8 @@ SYST52461 Big Data Storage and Analysis term project built with Databricks, PySp
 - **Scenario:** FreshRoute, a fictional grocery-delivery company operating 25 stores across five Ontario cities.
 - **Databricks location:** catalog `workspace`, schema `analytics`.
 - **Reproducible source data:** six related synthetic tables generated with seed `52461`.
-- **Published dashboard:** [FreshRoute Grocery Delivery Performance](https://dbc-c58ab985-c7cd.cloud.databricks.com/dashboardsv3/01f187bb678d15ae91676a0d5422a14e?o=7474657090248704).
+- **Dashboard evidence:** [public dashboard preview](https://github.com/HazimAli07/grocery-delivery-analytics-pipeline/blob/main/report/assets/dashboard_published.jpg) · [term-project report](https://github.com/HazimAli07/grocery-delivery-analytics-pipeline/blob/main/report/SYST52461_Term_Project_Report.pdf).
+- **Interactive Databricks dashboard:** workspace access required; the preview and report above are the recruiter-facing evidence.
 - **Final report:** [`report/SYST52461_Term_Project_Report.pdf`](report/SYST52461_Term_Project_Report.pdf), exactly five letter-size pages.
 
 ## Team and ownership
