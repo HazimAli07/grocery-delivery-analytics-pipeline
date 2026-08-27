@@ -2,6 +2,14 @@
 
 SYST52461 Big Data Storage and Analysis term project built with Databricks, PySpark, Delta tables, the Bronze-Silver-Gold medallion architecture, exploratory analysis, and a native Databricks dashboard.
 
+## Business question
+
+FreshRoute needs a repeatable view of customers, orders, stores, products, discounts, and deliveries so stakeholders can identify revenue drivers, customer patterns, and operational bottlenecks.
+
+## Tools
+
+Databricks · PySpark · Delta Lake · Spark SQL · Bronze-Silver-Gold architecture · GitHub · PDF reporting
+
 ## Project at a glance
 
 - **Scenario:** FreshRoute, a fictional grocery-delivery company operating 25 stores across five Ontario cities.
@@ -10,6 +18,12 @@ SYST52461 Big Data Storage and Analysis term project built with Databricks, PySp
 - **Dashboard evidence:** [public dashboard preview](https://github.com/HazimAli07/grocery-delivery-analytics-pipeline/blob/main/report/assets/dashboard_published.jpg) · [term-project report](https://github.com/HazimAli07/grocery-delivery-analytics-pipeline/blob/main/report/SYST52461_Term_Project_Report.pdf).
 - **Interactive Databricks dashboard:** workspace access required; the preview and report above are the recruiter-facing evidence.
 - **Final report:** [`report/SYST52461_Term_Project_Report.pdf`](report/SYST52461_Term_Project_Report.pdf), exactly five letter-size pages.
+
+## Visual evidence
+
+![Published dashboard preview](report/assets/dashboard_published.jpg)
+
+The [public dashboard preview](https://github.com/HazimAli07/grocery-delivery-analytics-pipeline/blob/main/report/assets/dashboard_published.jpg) and [five-page report](https://github.com/HazimAli07/grocery-delivery-analytics-pipeline/blob/main/report/SYST52461_Term_Project_Report.pdf) are the recruiter-facing evidence. The interactive Databricks dashboard requires workspace sign-in.
 
 ## Team and ownership
 
@@ -22,7 +36,7 @@ SYST52461 Big Data Storage and Analysis term project built with Databricks, PySp
 | Omar Leopoldo | [`OmarLeoR`](https://github.com/OmarLeoR) | Discount and revenue analysis |
 | Shreyansh Pankaj | [`ShreyanshJoshi4444`](https://github.com/ShreyanshJoshi4444) | Delivery performance |
 
-## Pipeline and notebook run order
+## Run in Databricks
 
 1. `notebooks/01_bronze_generation.ipynb` creates deliberately imperfect Bronze Delta tables for customers, stores, products, orders, order items, and deliveries.
 2. `notebooks/02_silver_processing.ipynb` parses, cleans, validates, deduplicates, and enforces primary-key and foreign-key integrity.
@@ -52,6 +66,12 @@ The leading category is **Meat & Seafood** with 2,710 units, $50,649.02 net reve
 - `orders.OrderID -> order_items.OrderID`
 - `products.ProductID -> order_items.ProductID`
 - `orders.OrderID -> deliveries.OrderID`
+
+## Limitations and evidence boundary
+
+- FreshRoute is a fictional Ontario grocery-delivery scenario using deterministic synthetic data; the KPIs are not real company performance.
+- The interactive dashboard is workspace-authenticated. Use the public preview and report when reviewing the project outside Databricks.
+- The reported KPIs reflect the verified Gold snapshot; rerunning the pipeline can produce a new snapshot that should be rechecked before publication.
 
 ## Repository structure
 
