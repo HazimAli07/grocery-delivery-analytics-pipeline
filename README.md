@@ -19,6 +19,10 @@ Databricks · PySpark · Delta Lake · Spark SQL · Bronze-Silver-Gold architect
 - **Interactive Databricks dashboard:** workspace access required; the preview and report above are the recruiter-facing evidence.
 - **Final report:** [`report/SYST52461_Term_Project_Report.pdf`](report/SYST52461_Term_Project_Report.pdf), exactly five letter-size pages.
 
+## My contribution
+
+My documented ownership was **customer analysis and final integration**. The project is a six-person team build using synthetic data; the other analytical workstreams and their owners are listed below. Review the [contribution record](docs/TEAM_CONTRIBUTIONS.md), [public dashboard preview](report/assets/dashboard_published.jpg) and [final report](report/SYST52461_Term_Project_Report.pdf) for the implementation and team evidence.
+
 ## Visual evidence
 
 ![Published dashboard preview](report/assets/dashboard_published.jpg)
