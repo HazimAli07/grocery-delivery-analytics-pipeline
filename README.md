@@ -2,6 +2,12 @@
 
 SYST52461 Big Data Storage and Analysis term project built with Databricks, PySpark, Delta tables, the Bronze-Silver-Gold medallion architecture, exploratory analysis, and a native Databricks dashboard.
 
+## Review the dashboard without a Databricks account
+
+Open the [dashboard screenshot](report/assets/dashboard_published.jpg) and [five-page report](report/SYST52461_Term_Project_Report.pdf). Start with the **27.14% on-time delivery rate**, then look at delivery distance and the way the dashboard defines completed orders. The [team contribution record](docs/TEAM_CONTRIBUTIONS.md) identifies the owners of each analysis. I owned customer analysis and final integration.
+
+The dataset represents a fictional business. The dashboard numbers describe that synthetic scenario.
+
 ## Business question
 
 FreshRoute needs a repeatable view of customers, orders, stores, products, discounts, and deliveries so stakeholders can identify revenue drivers, customer patterns, and operational bottlenecks.
