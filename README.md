@@ -2,7 +2,24 @@
 
 SYST52461 Big Data Storage and Analysis term project built with Databricks, PySpark, Delta tables, the Bronze-Silver-Gold medallion architecture, exploratory analysis, and a native Databricks dashboard.
 
-## Review the dashboard without a Databricks account
+## Public grocery basket study
+
+[Open Basket Clock](https://hazimali07.github.io/grocery-delivery-analytics-pipeline/) to compare checkout volume, average basket size and reorder share by day and hour. The source is **The Instacart Online Grocery Shopping Dataset 2017**, used here for non-commercial analysis. It contains **3,421,083 order headers**, including 75,000 held-out orders with no public item lists. The explorer uses **3,346,083 baskets and 33,819,106 item lines** from the prior and training files. Overall, 59.0% of those item lines were flagged as previously purchased by the same anonymous user.
+
+The pipeline checks cart positions, duplicated item keys, order and product references, and source totals. Only aggregate data and checksums are published. The source includes order timing and basket contents. Prices, delivery times and service performance are outside its scope. [Instacart source and terms](https://tech.instacart.com/3-million-instacart-orders-open-sourced-d40d29ead6f2) · [Aggregate evidence](docs/basket/evidence.json)
+
+Rebuild with Python 3.12 or later and DuckDB 1.5.6. The original Instacart download is unavailable. Two public archives provide the original files:
+
+```bash
+python -m pip install duckdb==1.5.6
+curl --fail --location https://codeload.github.com/subwaymatch/instacart-dataset-2017/tar.gz/refs/heads/main -o instacart-core.tar.gz
+tar -xf instacart-core.tar.gz
+unzip instacart-dataset-2017-main/orders.csv.zip -d instacart-dataset-2017-main
+curl --fail --location https://media.githubusercontent.com/media/tiepvupsu/tabml_data/master/instacart/order_products__prior.csv -o order_products__prior.csv
+python scripts/build_basket_clock.py instacart-dataset-2017-main order_products__prior.csv
+```
+
+## Original team project dashboard
 
 Open the [dashboard screenshot](report/assets/dashboard_published.jpg) and [five-page report](report/SYST52461_Term_Project_Report.pdf). Start with the **27.14% on-time delivery rate**, then look at delivery distance and the way the dashboard defines completed orders. The [team contribution record](docs/TEAM_CONTRIBUTIONS.md) identifies the owners of each analysis. I owned customer analysis and final integration.
 

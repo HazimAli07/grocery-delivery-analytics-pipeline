@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7eddf">
+  <meta name="description" content="Explore order volume, cart size and repeat purchases in over three million grocery orders from the public Instacart release.">
+  <meta property="og:title" content="Basket Clock | FreshRoute">
+  <meta property="og:image" content="https://raw.githubusercontent.com/HazimAli07/grocery-delivery-analytics-pipeline/main/report/assets/dashboard_published.jpg">
+  <title>Basket Clock | FreshRoute</title>
+  <link rel="stylesheet" href="basket/clock.css">
+  <script src="basket/clock.mjs" type="module"></script>
+</head>
+<body>
+  <header class="wrap mast">
+    <a href="./" class="brand">FreshRoute</a>
+    <nav aria-label="Main">
+      <a href="#clock">Basket clock</a>
+      <a href="#team">Team project</a>
+      <a href="https://github.com/HazimAli07/grocery-delivery-analytics-pipeline">GitHub ↗</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <div><p class="eyebrow">Instacart · 2017 public release</p><h1>Basket<br>Clock<span>.</span></h1></div>
+      <div>
+        <p>When were grocery baskets bigger, and when were shoppers coming back for familiar items?</p>
+        <dl><div><dt>Orders with items</dt><dd id="basket-count">—</dd></div><div><dt>Item lines</dt><dd id="line-count">—</dd></div></dl>
+      </div>
+    </div>
+    <p id="status" role="status">Loading basket data…</p>
+    <section id="clock" aria-labelledby="clock-title" hidden>
+      <div class="clock-head">
+        <div><h2 id="clock-title">A week of checkout activity</h2><p>Pick a day and hour for the basket profile. Arrow keys move between cells.</p></div>
+        <label>Measure <select id="metric"><option value="volume">Orders</option><option value="size">Average items per basket</option><option value="reorders">Reordered item share</option></select></label>
+      </div>
+      <div class="chart" tabindex="0" role="region" aria-label="Scrollable day and hour chart">
+        <table id="heatmap" aria-label="Grocery order measurements by day and hour"></table>
+      </div>
+      <div class="scale"><div id="legend" aria-label="Chart color scale"></div><p>Weekdays and hours follow the codes in the release.</p></div>
+      <div class="summary">
+        <div class="receipt">
+          <p class="eyebrow">Selected time slot</p>
+          <h3 id="slot-name"></h3>
+          <dl id="receipt" aria-live="polite"></dl>
+        </div>
+        <div class="departments">
+          <h3>Top departments by item lines</h3>
+          <ol id="departments"></ol>
+        </div>
+      </div>
+      <p><a href="basket/evidence.json">Open full aggregate data ↗</a></p>
+    </section>
+    <section class="team" id="team" aria-labelledby="team-title">
+      <article>
+        <p class="eyebrow">About the public dataset</p>
+        <h2 id="team-title">Grocery baskets &amp; delivery.</h2>
+        <p id="coverage">The Instacart release provides shopping basket contents.</p>
+        <p>Checkout prices, delivery times, locations, and service performance are outside this dataset. Each reorder flag refers to an item previously purchased by the same anonymous shopper.</p>
+      </article>
+      <article>
+        <p class="eyebrow">Original Databricks team project</p>
+        <h3>FreshRoute delivery analytics</h3>
+        <p>A six-person project used a simulated Ontario grocery chain to study delivery, sales, promotions, and store performance. Hazim Ali owned customer analysis and final integration.</p>
+        <p><a href="https://github.com/HazimAli07/grocery-delivery-analytics-pipeline/blob/main/report/SYST52461_Term_Project_Report.pdf">Read the team report ↗</a> · <a href="https://github.com/HazimAli07/grocery-delivery-analytics-pipeline/blob/main/docs/TEAM_CONTRIBUTIONS.md">Team credits ↗</a></p>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap">
+    <p>Source: <a href="https://tech.instacart.com/3-million-instacart-orders-open-sourced-d40d29ead6f2">The Instacart Online Grocery Shopping Dataset 2017</a>. Non-commercial analysis by Hazim Ali.</p>
+  </footer>
+</body>
+</html>
